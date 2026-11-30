@@ -1,0 +1,201 @@
+order_id,customer_id,customer_ref,city,category,quantity,unit_price,order_date,status,notes,source_line_number,row_structure_flag,extra_values,quantity_issue_flag,unit_price_issue_flag,city_original,city_normalized_flag,order_date_issue_flag
+1001,C027,C027,Islamabad,Home,3.0,3450.0,2026-05-21,completed,,2,False,,False,False,Islamabad,False,False
+1002,C051,C051,Karachi,Home,2.0,1950.0,2026-05-04,completed,fragile,3,False,,False,False,Karachi,False,False
+1003,C001,C001,Karachi,Electronics,1.0,7950.0,2026-03-09,completed,,4,False,,False,False,Karachi,False,False
+1004,C045,C045,Lahore,Home,1.0,3550.0,2026-06-03,completed,,5,False,,False,False,Lahore,False,False
+1005,C022,C022,Lahore,Electronics,2.0,8850.0,2026-05-28,completed,,6,False,,False,False,Lahore,False,False
+1006,C010,C010,Lahore,Electronics,3.0,3600.0,2026-03-16,completed,,7,False,,False,False,Lahore,False,False
+1007,C036,C036,Karachi,Home,3.0,2950.0,2026-04-21,completed,call before delivery,8,False,,False,False,Karachi,False,False
+1008,C043,C043,Karachi,Home,1.0,3800.0,2026-06-19,completed,,9,False,,False,False,Karachi,False,False
+1009,C014,C014,Islamabad,Home,3.0,1250.0,2026-03-16,completed,call before delivery,10,False,,False,False,Islamabad,False,False
+1010,C013,C013,Karachi,Grocery,1.0,300.0,2026-06-22,completed,,11,False,,False,False,KHI,True,False
+1011,C029,C029,Lahore,Fashion,2.0,1800.0,2026-04-10,completed,call before delivery,12,False,,False,False,Lahore,False,False
+1012,C002,C002,Karachi,Fashion,4.0,850.0,,completed,call before delivery,13,False,,False,False,Karachi,False,True
+1013,C005,C005,Karachi,Grocery,2.0,1050.0,2026-06-04,completed,fragile,14,False,,False,False,Karachi,False,False
+1014,C036,C036,Lahore,Fashion,2.0,950.0,2026-03-24,completed,,15,False,,False,False,Lahore,False,False
+1015,C023,C023,Karachi,Fashion,4.0,2500.0,2026-06-28,completed,,16,False,,False,False,Karachi,False,False
+1016,C011,C011,Lahore,Electronics,1.0,4700.0,2026-06-08,completed,,17,False,,False,False,Lahore,False,False
+1017,C044,C044,Karachi,Home,1.0,2300.0,2026-04-22,completed,,18,False,,False,False,Karachi,False,False
+1018,C032,C032,Karachi,Fashion,2.0,1800.0,2026-05-25,completed,,19,False,,False,False,Karachi,False,False
+1019,C036,C036,Islamabad,Home,1.0,3600.0,2026-06-12,completed,,20,False,,False,False,Islamabad,False,False
+1020,C054,C054,Karachi,Electronics,1.0,3150.0,2026-06-18,completed,,21,False,,False,False,KHI,True,False
+1021,C027,C027,Lahore,Electronics,1.0,4650.0,2026-04-20,completed,,22,False,,False,False,Lahore,False,False
+1022,C010,C010,Karachi,Home,3.0,3850.0,2026-03-07,completed,,23,False,,False,False,Karachi,False,False
+1023,C002,C002,Lahore,Grocery,1.0,,2026-04-16,completed,,24,False,,False,True,Lahore,False,False
+1024,C032,C032,Karachi,Grocery,2.0,1450.0,2026-05-01,completed,,25,False,,False,False,Karachi,False,False
+1025,C009,C009,Karachi,Fashion,4.0,2900.0,2026-03-02,completed,,26,False,,False,False,Karachi,False,False
+1026,C017,C017,Lahore,Electronics,2.0,6650.0,2026-05-22,completed,,27,False,,False,False,Lahore,False,False
+1027,C044,C044,Karachi,Fashion,2.0,3000.0,2026-06-12,completed,,28,False,,False,False,Karachi,False,False
+1028,C007,C007,Lahore,Home,2.0,1400.0,2026-03-24,completed,,29,False,,False,False,Lahore,False,False
+1029,C005,C005,Karachi,Home,4.0,1550.0,2026-05-23,completed,,30,False,,False,False,Karachi,False,False
+1030,C035,C035,Karachi,Fashion,1.0,1850.0,2026-05-03,completed,,31,False,,False,False,Karachi,False,False
+1031,C012,C012,Islamabad,Home,,3200.0,2026-03-26,completed,,32,False,,True,False,Islamabad,False,False
+1032,C051,C051,Lahore,Electronics,1.0,7450.0,2026-04-29,completed,,33,False,,False,False,Lahore,False,False
+1033,C055,C055,Karachi,Home,3.0,2250.0,2026-04-02,completed,,34,False,,False,False,Karachi,False,False
+1034,C025,C025,Islamabad,Home,1.0,2750.0,2026-06-01,completed,,35,False,,False,False,Islamabad,False,False
+1035,C037,C037,Islamabad,Grocery,1.0,950.0,2026-05-16,completed,,36,False,,False,False,Islamabad,False,False
+1036,C034,C034,Islamabad,Fashion,1.0,1500.0,2026-05-29,completed,fragile,37,False,,False,False,Islamabad,False,False
+1037,C005,C005,Karachi,Home,2.0,2850.0,2026-03-26,completed,,38,False,,False,False,Karachi,False,False
+1038,C043,C043,Karachi,Fashion,2.0,900.0,2026-06-20,completed,,39,False,,False,False,Karachi,False,False
+1039,C033,C033,Islamabad,Grocery,2.0,100.0,2026-05-27,completed,gift wrap,40,False,,False,False,Islamabad,False,False
+1040,C057,C057,Karachi,Grocery,2.0,200.0,,,,41,True,,False,False,Karachi,False,True
+1041,C003,C003,Lahore,Grocery,1.0,500.0,2026-05-30,completed,,42,False,,False,False,Lahore,False,False
+1042,C052,C052,Islamabad,Grocery,1.0,700.0,2026-04-19,completed,,43,False,,False,False,Islamabad,False,False
+1043,C041,C041,Karachi,Home,3.0,1300.0,2026-03-05,completed,call before delivery,44,False,,False,False,Karachi,False,False
+1044,C024,C024,Lahore,Grocery,3.0,1050.0,2026-06-22,completed,,45,False,,False,False,Lahore,False,False
+1045,C016,C016,Lahore,Fashion,2.0,2150.0,2026-04-19,completed,,46,False,,False,False,Lahore,False,False
+1046,C011,C011,Karachi,Electronics,1.0,5050.0,2026-04-09,completed,,47,False,,False,False,Karachi,False,False
+1047,C036,C036,Lahore,Electronics,1.0,3500.0,2026-05-06,completed,,48,False,,False,False,Lahore,False,False
+1048,C007,C007,Lahore,Grocery,1.0,1200.0,2026-04-25,completed,,49,False,,False,False,Lahore,False,False
+1049,C042,C042,Karachi,Fashion,2.0,2750.0,2026-03-25,completed,,50,False,,False,False,Karachi,False,False
+1050,C021,C021,Islamabad,Electronics,2.0,5750.0,2026-06-29,completed,,51,False,,False,False,Islamabad,False,False
+1051,C016,C016,Karachi,Home,2.0,2550.0,2026-05-31,completed,,52,False,,False,False,Karachi,False,False
+1052,C030,C030,Karachi,Grocery,2.0,750.0,2026-04-28,completed,,53,False,,False,False,Karachi,False,False
+1053,C040,C040,Karachi,Grocery,1.0,250.0,2026-03-25,completed,,54,False,,False,False,Karachi,False,False
+1054,C052,C052,Karachi,Fashion,,3350.0,2026-05-30,completed,,55,False,,True,False,Karachi,False,False
+1055,C033,C033,Lahore,Electronics,2.0,3000.0,2026-04-20,completed,gift wrap,56,False,,False,False,Lahore,False,False
+1056,C001,C001,Karachi,Home,2.0,1700.0,2026-03-13,completed,,57,False,,False,False,Karachi,False,False
+1057,C024,C024,Lahore,Grocery,1.0,650.0,2026-03-22,completed,,58,False,,False,False,Lahore,False,False
+1058,C020,C020,Karachi,Electronics,1.0,7800.0,2026-04-21,completed,,59,False,,False,False,Karachi,False,False
+1059,C057,C057,Karachi,Grocery,4.0,100.0,2026-05-24,completed,,60,False,,False,False,Karachi,False,False
+1060,C058,C058,Karachi,Grocery,4.0,1250.0,2026-06-06,completed,,61,False,,False,False,Karachi,False,False
+1061,C032,C032,Karachi,Electronics,4.0,8750.0,2026-04-30,completed,,62,False,,False,False,Karachi,False,False
+1062,C010,C010,Karachi,Fashion,1.0,1500.0,2026-04-08,completed,,63,False,,False,False,Karachi,False,False
+1063,C012,C012,Lahore,Electronics,2.0,3750.0,2026-05-26,completed,,64,False,,False,False,Lahore,False,False
+1064,C023,C023,Karachi,Fashion,1.0,1100.0,2026-03-05,completed,call before delivery,65,False,,False,False,karachi,True,False
+1065,C011,C011,Islamabad,Grocery,1.0,250.0,2026-03-30,completed,,66,False,,False,False,Islamabad,False,False
+1066,C027,C027,Lahore,Fashion,1.0,2800.0,2026-03-25,completed,fragile,67,False,,False,False,Lahore,False,False
+1067,C021,C021,Karachi,Electronics,4.0,5300.0,2026-03-28,completed,fragile,68,False,,False,False,Karachi,False,False
+1068,C039,C039,Karachi,Fashion,2.0,2600.0,2026-05-20,completed,,69,False,,False,False,Karachi,False,False
+1069,C032,C032,Karachi,Fashion,2.0,1100.0,2026-06-19,completed,gift wrap,70,False,,False,False,Karachi,False,False
+1070,C044,C044,Karachi,Fashion,1.0,1250.0,2026-05-27,completed,,71,False,,False,False,KHI,True,False
+1071,C014,C014,Karachi,Grocery,2.0,1200.0,2026-06-10,completed,,72,False,,False,False,Karachi,False,False
+1072,C012,C012,Lahore,Fashion,2.0,1400.0,2026-05-17,completed,,73,False,,False,False,Lahore,False,False
+1073,C012,C012,Islamabad,Home,2.0,3400.0,2026-03-27,completed,,74,False,,False,False,Islamabad,False,False
+1074,C050,C050,Karachi,Fashion,2.0,2950.0,2026-06-07,completed,,75,False,,False,False,Karachi,False,False
+1075,C026,C026,Karachi,Home,2.0,1900.0,2026-04-15,completed,,76,False,,False,False,Karachi,False,False
+1076,C059,C059,Karachi,Electronics,2.0,2800.0,2026-05-25,completed,,77,False,,False,False,Karachi,False,False
+1077,C060,C060,Karachi,Home,2.0,,2026-06-23,completed,fragile,78,False,,False,True,KHI,True,False
+1078,C016,C016,Islamabad,Home,3.0,3500.0,2026-05-18,completed,gift wrap,79,False,,False,False,Islamabad,False,False
+1079,C042,C042,Lahore,Home,1.0,2400.0,2026-03-24,completed,,80,False,,False,False,Lahore,False,False
+1080,C032,C032,Karachi,Home,2.0,2450.0,2026-03-06,completed,gift wrap,81,False,,False,False,Karachi,False,False
+1081,C051,C051,Karachi,Electronics,4.0,6800.0,2026-05-15,completed,gift wrap,82,False,,False,False,KHI,True,False
+1082,C047,C047,Lahore,Home,1.0,1800.0,2026-04-18,completed,,83,False,,False,False,Lahore,False,False
+1083,C001,C001,Karachi,Electronics,4.0,6250.0,2026-05-13,completed,gift wrap,84,False,,False,False,Karachi,False,False
+1084,C015,C015,Karachi,Grocery,4.0,1250.0,2026-05-10,completed,call before delivery,85,False,,False,False,Karachi,False,False
+1085,C024,C024,Lahore,Electronics,4.0,4150.0,2026-05-03,completed,,86,False,,False,False,Lahore,False,False
+1086,C025,C025,Karachi,Fashion,2.0,2600.0,2026-04-27,completed,,87,False,,False,False,karachi,True,False
+1087,C024,C024,Karachi,Electronics,3.0,5700.0,2026-06-02,completed,gift wrap,88,False,,False,False,Karachi,False,False
+1088,C039,C039,Karachi,Home,,2900.0,2026-06-22,completed,,89,False,,True,False,KHI,True,False
+1089,C041,C041,Karachi,Home,1.0,1700.0,2026-06-05,completed,,90,False,,False,False,Karachi,False,False
+1090,C042,C042,Islamabad,Fashion,1.0,2200.0,2026-03-27,completed,,91,False,,False,False,Islamabad,False,False
+1091,C014,C014,Islamabad,Grocery,1.0,1150.0,2026-06-24,completed,,92,False,,False,False,Islamabad,False,False
+1092,C001,C001,Karachi,Fashion,1.0,3250.0,2026-03-19,completed,,93,False,,False,False,Karachi,False,False
+1093,C045,C045,Islamabad,Fashion,4.0,1900.0,2026-03-08,completed,,94,False,,False,False,Islamabad,False,False
+1094,C047,C047,Islamabad,Electronics,1.0,8150.0,2026-05-02,completed,fragile,95,False,,False,False,Islamabad,False,False
+1095,C028,C028,Karachi,Fashion,3.0,650.0,2026-05-21,completed,,96,False,,False,False,Karachi,False,False
+1096,C026,C026,Islamabad,Fashion,4.0,2000.0,2026-05-21,completed,gift wrap,97,False,,False,False,Islamabad,False,False
+1097,C029,C029,Karachi,Home,4.0,2250.0,2026-03-03,completed,gift wrap,98,False,,False,False,Karachi,False,False
+1098,C023,C023,Karachi,Electronics,2.0,4450.0,2026-03-22,completed,,99,False,,False,False,karachi,True,False
+1099,C045,C045,Lahore,Fashion,1.0,1550.0,,completed,,100,False,,False,False,Lahore,False,True
+1100,C013,C013,Karachi,Home,1.0,850.0,2026-05-19,completed,,101,False,,False,False,Karachi,False,False
+1101,C036,C036,Lahore,Home,1.0,1850.0,2026-05-08,completed,,102,False,,False,False,Lahore,False,False
+1102,C049,C049,Islamabad,Electronics,1.0,5100.0,2026-05-29,completed,,103,False,,False,False,Islamabad,False,False
+1103,C006,C006,Karachi,Electronics,4.0,5600.0,2026-03-29,completed,,104,False,,False,False,Karachi,False,False
+1104,C028,C028,Lahore,Home,2.0,850.0,2026-04-21,completed,,105,False,,False,False,Lahore,False,False
+1105,C057,C057,Karachi,Fashion,4.0,1900.0,2026-03-05,completed,call before delivery,106,False,,False,False,Karachi,False,False
+1106,C050,C050,Karachi,Grocery,4.0,1000.0,2026-05-01,completed,,107,False,,False,False,Karachi,False,False
+1107,C050,C050,Islamabad,Electronics,1.0,8500.0,2026-06-01,completed,,108,False,,False,False,Islamabad,False,False
+1108,C019,C019,Karachi,Home,1.0,3150.0,2026-05-24,completed,call before delivery,109,False,,False,False,karachi,True,False
+1109,C059,C059,Karachi,Grocery,4.0,550.0,2026-03-07,completed,,110,False,,False,False,KHI,True,False
+1110,C032,C032,Karachi,Electronics,1.0,4250.0,2026-06-05,completed,,111,False,,False,False,KHI,True,False
+1111,C025,C025,Karachi,Fashion,1.0,1450.0,2026-05-24,completed,gift wrap,112,False,,False,False,Karachi,False,False
+1112,C024,C024,Islamabad,Electronics,3.0,7900.0,2026-05-05,completed,,113,False,,False,False,Islamabad,False,False
+1113,C036,C036,Karachi,Home,1.0,2050.0,2026-03-06,completed,call before delivery,114,False,,False,False,KHI,True,False
+1114,C028,C028,Lahore,Fashion,1.0,3050.0,2026-06-25,completed,,115,False,,False,False,Lahore,False,False
+1115,C011,C011,Lahore,Home,1.0,2150.0,2026-03-28,completed,,116,False,,False,False,Lahore,False,False
+1116,C043,C043,Karachi,Electronics,4.0,5450.0,2026-06-17,completed,gift wrap,117,False,,False,False,Karachi,False,False
+1117,C034,C034,Karachi,Fashion,4.0,1800.0,2026-03-25,completed,,118,False,,False,False,Karachi,False,False
+1118,C031,C031,Karachi,Fashion,1.0,1650.0,2026-04-17,completed,,119,False,,False,False,KHI,True,False
+1119,C057,C057,Lahore,Electronics,1.0,5600.0,2026-06-01,completed,,120,False,,False,False,Lahore,False,False
+1120,C053,C053,Karachi,Grocery,4.0,350.0,2026-06-01,completed,,121,False,,False,False,Karachi,False,False
+1121,C059,C059,Karachi,Fashion,1.0,1250.0,2026-06-10,completed,,122,True,unexpected,False,False,Karachi,False,False
+1122,C058,C058,Islamabad,Electronics,1.0,7300.0,2026-03-25,completed,call before delivery,123,False,,False,False,Islamabad,False,False
+1123,C011,C011,Karachi,Home,3.0,3550.0,2026-04-18,completed,,124,False,,False,False,Karachi,False,False
+1124,C004,C004,Karachi,Grocery,1.0,1200.0,2026-03-01,completed,,125,False,,False,False,Karachi,False,False
+1125,C008,C008,Lahore,Grocery,4.0,850.0,2026-03-07,completed,,126,False,,False,False,Lahore,False,False
+1126,C012,C012,Karachi,Electronics,2.0,6250.0,2026-05-23,completed,gift wrap,127,False,,False,False,KHI,True,False
+1127,C050,C050,Karachi,Grocery,2.0,1250.0,2026-05-10,completed,,128,False,,False,False,karachi,True,False
+1128,C001,C001,Lahore,Fashion,3.0,1900.0,2026-06-15,completed,,129,False,,False,False,Lahore,False,False
+1129,C057,C057,Karachi,Fashion,3.0,1400.0,2026-06-17,completed,,130,False,,False,False,Karachi,False,False
+1130,C042,C042,Karachi,Fashion,3.0,1700.0,2026-03-27,completed,,131,False,,False,False,Karachi,False,False
+1131,C051,C051,Karachi,Fashion,4.0,1100.0,2026-03-01,completed,,132,False,,False,False,Karachi,False,False
+1132,C051,C051,Karachi,Home,1.0,2150.0,2026-05-04,completed,,133,False,,False,False,Karachi,False,False
+1133,C012,C012,Lahore,Electronics,1.0,5450.0,2026-06-17,completed,,134,False,,False,False,Lahore,False,False
+1134,C039,C039,Karachi,Home,4.0,2050.0,2026-03-13,completed,,135,False,,False,False,KHI,True,False
+1135,C017,C017,Lahore,Grocery,1.0,400.0,2026-06-02,completed,,136,False,,False,False,Lahore,False,False
+1136,C048,C048,Lahore,Fashion,3.0,700.0,2026-04-01,completed,,137,False,,False,False,Lahore,False,False
+1137,C020,C020,Karachi,Home,4.0,3550.0,2026-06-07,completed,,138,False,,False,False,Karachi,False,False
+1138,C030,C030,Karachi,Grocery,3.0,1200.0,2026-06-28,completed,,139,False,,False,False,Karachi,False,False
+1139,C004,C004,Karachi,Grocery,2.0,850.0,2026-03-11,completed,call before delivery,140,False,,False,False,Karachi,False,False
+1140,C040,C040,Karachi,Electronics,4.0,,2026-06-01,completed,,141,False,,False,True,KHI,True,False
+1141,C047,C047,Lahore,Home,3.0,800.0,2026-05-20,completed,,142,False,,False,False,Lahore,False,False
+1142,C037,C037,Lahore,Electronics,2.0,7150.0,2026-05-17,completed,,143,False,,False,False,Lahore,False,False
+1143,C048,C048,Karachi,Grocery,1.0,350.0,2026-05-12,completed,,144,False,,False,False,Karachi,False,False
+1144,C005,C005,Lahore,Fashion,1.0,1100.0,2026-06-26,completed,,145,False,,False,False,Lahore,False,False
+1145,C050,C050,Lahore,Fashion,1.0,1850.0,2026-05-08,completed,,146,False,,False,False,Lahore,False,False
+1146,C059,C059,Lahore,Electronics,1.0,5050.0,2026-06-22,completed,,147,False,,False,False,Lahore,False,False
+1147,C031,C031,Islamabad,Fashion,1.0,2200.0,2026-06-16,completed,,148,False,,False,False,Islamabad,False,False
+1148,C018,C018,Lahore,Grocery,4.0,400.0,2026-05-27,completed,,149,False,,False,False,Lahore,False,False
+1149,C035,C035,Karachi,Grocery,2.0,1300.0,2026-03-30,completed,,150,False,,False,False,Karachi,False,False
+1150,C035,C035,Karachi,Home,2.0,1850.0,,completed,,151,False,,False,False,karachi,True,True
+1151,C028,C028,Islamabad,Grocery,2.0,950.0,2026-04-04,completed,,152,False,,False,False,Islamabad,False,False
+1152,C006,C006,Karachi,Fashion,4.0,2500.0,2026-05-22,completed,,153,False,,False,False,KHI,True,False
+1153,C014,C014,Islamabad,Electronics,2.0,4650.0,2026-05-29,completed,,154,False,,False,False,Islamabad,False,False
+1154,C041,C041,Karachi,Home,2.0,3450.0,2026-05-27,completed,,155,False,,False,False,karachi,True,False
+1155,C028,C028,Lahore,Home,1.0,850.0,2026-05-31,completed,,156,False,,False,False,Lahore,False,False
+1156,C013,C013,Islamabad,Grocery,3.0,1150.0,2026-04-03,completed,,157,False,,False,False,Islamabad,False,False
+1157,C038,C038,Lahore,Fashion,3.0,3450.0,2026-03-30,completed,,158,False,,False,False,Lahore,False,False
+1158,C024,C024,Karachi,Fashion,1.0,2250.0,2026-04-24,completed,fragile,159,False,,False,False,Karachi,False,False
+1159,C044,C044,Karachi,Fashion,1.0,3450.0,2026-03-30,completed,,160,False,,False,False,Karachi,False,False
+1160,C042,C042,Lahore,Fashion,4.0,1300.0,2026-03-22,completed,,161,False,,False,False,Lahore,False,False
+1161,C003,C003,Karachi,Electronics,1.0,8650.0,2026-06-14,completed,,162,False,,False,False,Karachi,False,False
+1162,C025,C025,Karachi,Grocery,4.0,550.0,2026-04-29,completed,,163,False,,False,False,Karachi,False,False
+1163,C012,C012,Karachi,Home,2.0,3200.0,2026-05-22,completed,gift wrap,164,False,,False,False,Karachi,False,False
+1164,C052,C052,Islamabad,Grocery,2.0,600.0,2026-03-16,completed,,165,False,,False,False,Islamabad,False,False
+1165,C007,C007,Lahore,Home,1.0,2950.0,2026-03-06,completed,,166,False,,False,False,Lahore,False,False
+1166,C036,C036,Karachi,Fashion,2.0,3100.0,2026-06-02,completed,call before delivery,167,False,,False,False,karachi,True,False
+1167,C052,C052,Karachi,Electronics,3.0,7600.0,2026-03-07,completed,fragile,168,False,,False,False,karachi,True,False
+1168,C023,C023,Karachi,Home,2.0,3950.0,2026-03-12,completed,,169,False,,False,False,Karachi,False,False
+1169,C026,C026,Karachi,Grocery,2.0,1100.0,2026-04-27,completed,call before delivery,170,False,,False,False,KHI,True,False
+1170,C027,C027,Karachi,Electronics,1.0,3150.0,2026-06-07,completed,,171,False,,False,False,Karachi,False,False
+1171,C017,C017,Karachi,Grocery,1.0,1000.0,,completed,,172,False,,False,False,Karachi,False,True
+1172,C025,C025,Lahore,Grocery,1.0,1350.0,2026-03-25,completed,,173,False,,False,False,Lahore,False,False
+1173,C049,C049,Karachi,Fashion,4.0,1500.0,2026-05-27,completed,gift wrap,174,False,,False,False,Karachi,False,False
+1174,C018,C018,Islamabad,Electronics,1.0,4000.0,2026-06-25,completed,call before delivery,175,False,,False,False,Islamabad,False,False
+1175,C051,C051,Karachi,Fashion,4.0,1950.0,2026-04-12,completed,,176,False,,False,False,Karachi,False,False
+1176,C005,C005,Islamabad,Fashion,4.0,3300.0,2026-03-18,completed,,177,False,,False,False,Islamabad,False,False
+1177,C013,C013,Lahore,Electronics,1.0,7650.0,2026-05-07,completed,fragile,178,False,,False,False,Lahore,False,False
+1178,C007,C007,Karachi,Grocery,2.0,1300.0,2026-06-24,completed,,179,False,,False,False,Karachi,False,False
+1179,C046,C046,Karachi,Grocery,2.0,400.0,2026-04-23,completed,,180,False,,False,False,Karachi,False,False
+1180,C053,C053,Karachi,Fashion,1.0,650.0,2026-03-22,completed,,181,False,,False,False,Karachi,False,False
+1181,C039,C039,Karachi,Fashion,2.0,2500.0,2026-05-29,completed,,182,False,,False,False,Karachi,False,False
+1182,C019,C019,Karachi,Grocery,4.0,200.0,2026-06-14,completed,,183,False,,False,False,Karachi,False,False
+1183,C059,C059,Karachi,Home,2.0,3250.0,2026-04-24,completed,,184,False,,False,False,Karachi,False,False
+1184,C031,C031,Karachi,Fashion,3.0,2650.0,2026-04-04,completed,,185,False,,False,False,Karachi,False,False
+1185,C003,C003,Karachi,Home,2.0,3250.0,2026-04-10,completed,gift wrap,186,False,,False,False,Karachi,False,False
+1186,C053,C053,Lahore,Fashion,3.0,2750.0,2026-03-07,completed,,187,False,,False,False,Lahore,False,False
+1187,C012,C012,Karachi,Fashion,3.0,700.0,2026-03-17,completed,,188,False,,False,False,Karachi,False,False
+1188,C033,C033,Karachi,Fashion,4.0,1100.0,2026-04-19,completed,fragile,189,False,,False,False,Karachi,False,False
+1189,C006,C006,Islamabad,Electronics,1.0,8000.0,2026-05-28,completed,,190,False,,False,False,Islamabad,False,False
+1190,C025,C025,Karachi,Fashion,2.0,2100.0,2026-06-09,completed,,191,False,,False,False,Karachi,False,False
+1191,C041,C041,Islamabad,Grocery,3.0,1450.0,2026-04-13,completed,,192,False,,False,False,Islamabad,False,False
+1192,C014,C014,Lahore,Fashion,1.0,1100.0,2026-06-11,completed,call before delivery,193,False,,False,False,Lahore,False,False
+1193,C001,C001,Karachi,Home,2.0,850.0,2026-05-01,completed,,194,False,,False,False,Karachi,False,False
+1194,C012,C012,Islamabad,Home,1.0,1050.0,2026-03-18,completed,,195,False,,False,False,Islamabad,False,False
+1195,C013,C013,Karachi,Home,1.0,3850.0,2026-04-10,completed,,196,False,,False,False,Karachi,False,False
+1196,C042,C042,Karachi,Home,1.0,2600.0,2026-04-23,completed,,197,False,,False,False,KHI,True,False
+1197,C025,C025,Lahore,Fashion,1.0,1250.0,2026-06-20,completed,,198,False,,False,False,Lahore,False,False
+1198,C057,C057,Karachi,Electronics,4.0,5900.0,2026-04-01,completed,fragile,199,False,,False,False,karachi,True,False
+1199,C015,C015,Karachi,Grocery,3.0,1050.0,2026-04-10,completed,,200,False,,False,False,Karachi,False,False
+1200,C048,C048,Lahore,Electronics,2.0,3100.0,2026-05-13,completed,,201,False,,False,False,Lahore,False,False
